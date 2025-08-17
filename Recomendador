@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recomendação de Filme - Interestelar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #0d1b2a, #1b263b);
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #0a1128;
+            text-align: center;
+            padding: 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+        main p {
+            max-width: 700px;
+            margin: auto;
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+        footer {
+            background-color: #0a1128;
+            text-align: center;
+            padding: 15px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🎬 Filme Recomendado: Interestelar</h1>
+    </header>
+
+    <main>
+        <h2>Sinopse</h2>
+        <p>
+            Em um futuro distópico onde a Terra enfrenta escassez de recursos, um grupo de astronautas parte 
+            em uma missão ousada através de um buraco de minhoca em busca de um novo lar para a humanidade. 
+            Interestelar é uma emocionante jornada de amor, sacrifício e sobrevivência, dirigida por Christopher Nolan.
+        </p>
+    </main>
+
+    <footer>
+        &copy; 2025 - Recomendador de Filmes | Criado por Yasmin kauane 
+    </footer>
+</body>
+</html>
